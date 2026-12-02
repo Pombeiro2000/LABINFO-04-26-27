@@ -1,0 +1,58 @@
+NOME: João Pombeiro
+NMEC: 93424
+
+-Tarefa 1 (Codespace)
+
+pwd
+cat identificacao.txt
+git status
+git add identificacao.txt
+git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+git push
+
+
+-Tarefa 2 (Codespace)
+
+mkdir js css
+cd js
+echo "//ficheiro de script" > script.js
+touch ../css/style.css
+cd ..
+pwd
+history > cmdsTarefa2.txt
+git add .
+git commit -m "2ª tarefa concluída: pastas js e css criadas."
+git config --global user.email "teu_email@ua.pt"
+git config --global user.name "Nome Completo"
+git commit -m "2ª tarefa concluída: pastas js e css criadas."
+git push origin main
+
+
+-Tarefa 3 (local)
+
+cd laboratorios_informatica
+git clone https://github.com/Pombeiro2000/LABINFO-04-26-27.git
+cd LABINFO-04-26-27
+code .
+git add index.html
+git commit -m "3ª tarefa concluída"
+git push
+
+-Tarefa 4 (local)
+
+git add index.html
+git commit -m "4ª tarefa"
+git push
+
+
+-Tarefa 5 (local)
+
+git add .
+git commit -m "5ª tarefa cumprida"
+git push
+
+-Tarefa 4 (local)
+
+git add .
+git commit -m "6ª tarefa concluída"
+git push
